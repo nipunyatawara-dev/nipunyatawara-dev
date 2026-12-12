@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Nipun Yatawara · Colombo, Sri Lanka</title>
+  <desc id="desc">I build local-first apps. The Lotus Tower and the city skyline at sunset.</desc>
+  <style>
+    .mono { font-family: Menlo, Consolas, 'Liberation Mono', monospace }
+    @media (prefers-reduced-motion: no-preference) {
+      #cover { animation: type 2.5s steps(25) .55s both }
+      #caret { animation: type 2.5s steps(25) .55s both, blink .8s steps(1) 6 }
+      #stars { animation: glint 2.2s ease-in-out 2 }
+      #meteor { animation: streak 1.6s ease-out 1.8s both }
+    }
+    @keyframes type { from { transform: translateX(-375px) } to { transform: translateX(0) } }
+    @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+    @keyframes glint { 50% { opacity: .25 } }
+    @keyframes streak {
+      from { opacity: 0; transform: translate(85px,-35px) }
+      20% { opacity: 1 }
+      to { opacity: 0; transform: translate(-100px,41px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1080" height="300" rx="22"/></clipPath>
+    <clipPath id="line"><rect id="cover" x="89" y="188" width="375" height="46"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#171943"/><stop offset=".29" stop-color="#56448f"/>
+      <stop offset=".53" stop-color="#e87c9d"/><stop offset=".73" stop-color="#ffb277"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffc67a"/><stop offset=".54" stop-color="#fc8070" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#f97e9f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#11132e"/><stop offset=".34" stop-color="#161735"/>
+      <stop offset=".47" stop-color="#191b40" stop-opacity=".94"/>
+      <stop offset=".62" stop-color="#22204c" stop-opacity=".5"/>
+      <stop offset=".78" stop-color="#292054" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffad0"/><stop offset=".65" stop-color="#ffdb8c"/><stop offset="1" stop-color="#ff9772"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#8861aa"/><stop offset=".26" stop-color="#554b91"/><stop offset="1" stop-color="#22204d"/>
+    </linearGradient>
+    <linearGradient id="wake" gradientUnits="userSpaceOnUse" x1="738" x2="974">
+      <stop stop-color="#f583aa" stop-opacity="0"/><stop offset=".5" stop-color="#ff9d85"/><stop offset="1" stop-color="#f583aa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#fff3cb"/><stop offset="1" stop-color="#fff3cb" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="windows" width="8" height="11" patternUnits="userSpaceOnUse">
+      <path fill="#ffa18c" d="M0 0h3v1H0zM4 4h2v1H4zM0 8h3v1H0z"/>
+    </pattern>
+    <pattern id="floors" width="10" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#b18bc7" stroke-width="1.5" d="M0 1h10"/>
+    </pattern>
+    <path id="star" d="M0-6Q.5-.5 5 0Q.5.5 0 6Q-.5.5-5 0Q-.5-.5 0-6" fill="#fff6cd"/>
+    <g id="twin">
+      <path d="M0 0l13-5 11 4v86H0" fill="#302657"/>
+      <path d="M0 0l13-5v86H0" fill="#854976"/>
+      <path d="M1 1l11-4v82H1" fill="url(#floors)"/>
+      <path d="M15 1h7v73h-7z" fill="url(#windows)" opacity=".6"/>
+      <path d="M0 0l13-5 11 4" stroke="#ffb888" fill="none"/>
+    </g>
+    <g id="palm" fill="#131535">
+      <path d="M-4 95Q-11 55 0 0Q-6 57 4 95Z"/>
+      <path d="M0 0Q-20-28-49-6Q-32-11-27-8l6-3-3 4 10 2 6 4Z
+               M0 0Q-27-6-37 24l12-11 6-1-2-2 6-1 4-4-1 3Z
+               M0 0Q-15 2-14 32l6-12-1-6 2 3 3-8Z
+               M0 0Q-1-25-28-31l14 11 2 5 2-1 2 7Z
+               M0 0Q9-32 38-22l-16 4-3 4h-5l-1 4Z
+               M0 0Q32-22 51 6L36 0l-5 1-9-3 2 2Z
+               M0 0Q24-7 29 27l-11-12-4-2v-3l-6-2Z
+               M0 0Q10-29 3-37L0-22l-2 4Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1080v300H0z"/>
+    <ellipse fill="url(#light)" cx="858" cy="185" rx="255" ry="187"/>
+    <circle cx="856" cy="162" r="77" fill="#ffbd8b" opacity=".15"/>
+    <circle cx="856" cy="162" r="68" fill="url(#sun)"/>
+    <!-- High clouds -->
+    <path fill="#fba1b4" opacity=".47" d="M550 90l70-7 13-6 33 1 62-3-31 5-35 2-23 6zM940 70l59-5 17-6 15-1 49-11v16l-36 1-27 6zM878 111l84-5 44 3-55 1-41 3zM607 104l80-3-26 4z"/>
+    <path fill="#ffb08e" d="M665 127l72-4 19-5 36 2 42-1-22 4-60 1-20 4zM869 142l38-4 19-4 57 2-22 4zM790 152l39-2-19 3z"/>
+    <path fill="#d3618a" opacity=".63" d="M878 155l74-6 26-8 57 3 45-5v11l-47 4-32-2zM602 139l76-9 41 1 46 4-87 2z"/>
+    <!-- Distant shoreline -->
+    <path fill="#aa5a87" d="M480 180l118-19 47 12 41-5 22 5 14-3 41 11 47-7 50 9 73-11 74 5 73-20v70H480z"/>
+    <path fill="#764373" d="M510 204v-20h80v-8h20v9h14v-25h10v9h5v-6h8v19h15v-30h12v20h13v15h17v-13h37v-8h15v-17h9v29h8v-17h6v9h12v19h21v-6h9v-18h7v27h16v-10h8v-5h10v16h15v-21h11v5h19v-21h14v15h28v-12h40v11h15v-20h58v65H510z"/>
+    <path fill="#493267" d="M532 222v-44h14v-10h6v-11h17v10h8v28h12v-44h8v-11h13v44h18v-7h14v17h7v-57h24v54h12v-12h14v-13h14v-5h17v45h25v-26h14v10h24v-6h18v18h23v-6h11v-9h23v13h17v-42h16v29h10v-14h44v20h26v-20h34v-38h34v61h41v29z"/>
+    <path fill="url(#windows)" opacity=".7" d="M594 152h12v34h-12zM651 142h19v40h-19zM718 167h9v29h-9zM887 160h7v30h-7zM1018 140h14v52h-14z"/>
+    <use xlink:href="#twin" x="928" y="134"/>
+    <use xlink:href="#twin" x="954" y="127"/>
+    <!-- Lotus Tower -->
+    <g transform="translate(783 0)">
+      <path fill="#251f48" d="M-6 211L-2 98h4l6 113zM-2 79V52l1-4V24h2v24l1 4v27z"/>
+      <path stroke="#ff917e" d="M2 110l3 86M1 54v13"/>
+      <path d="M-15 87q0-14 15-14t15 14z" fill="#39234d"/>
+      <path d="M-14 83h28M-12 79h24" stroke="#ff987f" stroke-width="2"/>
+      <path d="M-21 84Q-19 103 0 110Q19 103 21 84L12 91L7 85L0 93L-7 85L-12 91Z" fill="#332351"/>
+      <path d="M-19 87L-5 104L-12 94ZM-6 88L0 105L6 88L0 95ZM19 87L5 104L12 94Z" fill="#ff7199"/>
+      <path d="M-7 109h14" stroke="#292049" stroke-width="3"/>
+      <circle cy="24" r="1.7" fill="#ff99ac"/>
+    </g>
+    <path fill="#231e49" d="M490 224v-30h84v-22h12v19h15v-11h24v19h17v-12h29v17h10v-39h13v-6h6v43h8v-10h18v-8h17v24h8v-11h12v12h8v-4l13-8 15 8v5h9v-16h9v13h21v-6h25v11h12v-9h9v-7h19v-9h10v-51l15-8v76h12v-14h24v8h13v-44l19-10v48h11v-14h39v44z"/>
+    <path fill="url(#windows)" d="M683 168h12v33h-12zM729 187h12v21h-12zM916 139h9v62h-9zM978 156h14v48h-14zM614 184h9v14h-9zM810 196h6v13h-6z"/>
+    <path fill="#17183d" d="M416 226v-30l72 8h63v7h23v-12h21v9h31v-3h19v9h48v-8h15v6h22v-3h13v6h82v-4h20v5h65v-10h20v-3h20v9h16v-9h114v23z"/>
+    <path d="M627 219h431" stroke="#ffb47e" stroke-width="2" stroke-dasharray="3 4 7 13 1 5 2 4"/>
+    <!-- Sea and reflections -->
+    <path fill="url(#sea)" d="M0 224h1080v76H0z"/>
+    <path fill="url(#wake)" d="M713 224h286l54 76H659z"/>
+    <path fill="#ffcc92" d="M810 225h92l-20 2h-52zM831 229h55v2h-55zM818 234h75l-24 2h-41zM843 238h33v2h-33zM802 242h74l-4 2h-32zM824 249h64l-26 2zM854 255h35v2h-35zM821 262h53l-32 2zM832 274h41l-21 2zM851 285h25v1h-25z"/>
+    <path stroke="#ffb093" opacity=".75" stroke-width="2" d="M623 229h13m55 0h17m10 6h10m-48 4h13m77-12h23m-17 4h10m-15 9h20m-14 4h15m-9 6h6m114-18h17m27-5h24m-30 6h12m-17 9h16m-11 9h22m-63 17h19m-153 19h41"/>
+    <path stroke="#252450" stroke-width="2" opacity=".52" d="M495 231h180m44 2h38m-126 13h84m30 4h25m44-2h19m-59 9h41m-287 4h175m-22 8h86m29 2h22m-210 15h123m37-6h68m-32 13h97m67-56h130m-183 8h41m-49 7h29m-39 12h59m-40 14h100m-129 12h52"/>
+    <path fill="#151636" d="M896 300l34-14 25-4 20-19 32-8 16-14 57-9v68z"/>
+    <use xlink:href="#palm" transform="translate(1034 114) rotate(-10) scale(1.5)"/>
+    <use xlink:href="#palm" transform="translate(1006 188) rotate(-15) scale(.94)"/>
+    <use xlink:href="#palm" transform="translate(1062 168) rotate(7) scale(1.12)"/>
+    <path fill="url(#shade)" d="M0 0h1080v300H0z"/>
+    <g fill="#fbdeea" opacity=".77">
+      <circle cx="193" cy="28" r="1"/><circle cx="386" cy="58" r="1.4"/><circle cx="523" cy="35" r="1"/>
+      <circle cx="461" cy="92" r="1"/><circle cx="586" cy="12" r="1.3"/><circle cx="625" cy="83" r="1"/>
+      <circle cx="693" cy="32" r="1.2"/><circle cx="717" cy="58" r="1"/><circle cx="845" cy="46" r="1.3"/>
+      <circle cx="888" cy="17" r="1"/><circle cx="996" cy="34" r="1.4"/><circle cx="937" cy="76" r="1"/>
+      <circle cx="565" cy="155" r="1"/><circle cx="138" cy="264" r="1"/><circle cx="487" cy="247" r="1.2"/>
+    </g>
+    <g id="stars">
+      <use xlink:href="#star" x="441" y="38"/><use xlink:href="#star" x="580" y="78"/>
+      <use xlink:href="#star" x="742" y="30"/><use xlink:href="#star" x="929" y="44"/>
+    </g>
+    <path id="meteor" d="M574 65l83-36-79 36z" fill="url(#trail)" opacity="0"/>
+    <path d="M691 114q6-2 10 2 1-6 7-8m4-8q4 0 6 3 2-5 6-5m-51 6q4-1 7 2 2-5 6-5" fill="none" stroke="#231d46" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Lettering -->
+    <g transform="translate(66 77)" fill="none" stroke="#ffab91" stroke-width="2.4">
+      <path d="M0 11Q-9 1-9-3a9 9 0 0 1 18 0Q9 1 0 11Z"/><circle cy="-3" r="3"/>
+    </g>
+    <text x="89" y="83" class="mono" font-size="19" font-weight="bold" letter-spacing="2.1" fill="#ffc1aa">COLOMBO, SRI LANKA</text>
+    <text x="52" y="164" font-family="Arial, Helvetica, sans-serif" font-size="68" letter-spacing="-3.2" font-weight="bold" fill="#fffbfb">Nipun Yatawara<tspan fill="#ffa287">.</tspan></text>
+    <path d="M59 201l10 9-10 9" stroke="#ffa78c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="89" y="218" class="mono" fill="#dddafa" font-size="25" textLength="375" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">I build local-first apps.</text>
+    <rect id="caret" x="468" y="197" width="3" height="26" fill="#ffa78c"/>
+  </g>
+</svg>
