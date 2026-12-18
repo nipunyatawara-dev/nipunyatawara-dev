@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="du-title du-desc">
+  <title id="du-title">Duocle desktop focus effect preview</title>
+  <desc id="du-desc">Desktop screen illustrating Duocle: two background application windows are softly blurred while the active foreground window remains sharp.</desc>
+  <defs>
+    <clipPath id="du-plate"><rect x="0.5" y="0.5" width="439" height="215" rx="12"/></clipPath>
+    <filter id="du-blur" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="du-focus-shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#171614" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#du-plate)">
+    <rect width="440" height="216" fill="#f7f5f0"/>
+
+    <!-- Top macOS-style menu bar with balanced 16px margins -->
+    <rect x="0" y="0" width="440" height="24" fill="#f1eee7"/>
+    <line x1="0" y1="24" x2="440" y2="24" stroke="#ddd8cd" stroke-width="0.9"/>
+    <text x="16" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#78736a">Window</text>
+    <text x="62" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#78736a">View</text>
+    <g transform="translate(376, 7.5)" fill="none" stroke="#171614" stroke-width="1.3">
+      <circle cx="4.5" cy="4.5" r="3.6" opacity="0.45"/>
+      <circle cx="8.5" cy="4.5" r="3.6"/>
+    </g>
+    <circle cx="398" cy="12" r="2.6" fill="#c44b24"/>
+    <text x="424" y="15.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#78736a">On</text>
+
+    <!-- Blurred background desktop layer -->
+    <g filter="url(#du-blur)" opacity="0.78">
+      <rect x="16" y="42" width="166" height="148" rx="7" fill="#eae6dc" stroke="#d5d0c4" stroke-width="1"/>
+      <rect x="16" y="42" width="166" height="22" rx="7" fill="#d5d0c4"/>
+      <rect x="28" y="78" width="96" height="7" rx="3" fill="#c5bfb2"/>
+      <rect x="28" y="94" width="128" height="6" rx="3" fill="#c5bfb2" opacity="0.7"/>
+      <rect x="28" y="108" width="114" height="6" rx="3" fill="#c5bfb2" opacity="0.7"/>
+      <rect x="28" y="128" width="84" height="36" rx="4" fill="#d5d0c4"/>
+
+      <rect x="266" y="38" width="158" height="156" rx="7" fill="#eae6dc" stroke="#d5d0c4" stroke-width="1"/>
+      <rect x="266" y="38" width="158" height="22" rx="7" fill="#d5d0c4"/>
+      <rect x="280" y="74" width="110" height="7" rx="3" fill="#c5bfb2"/>
+      <rect x="280" y="90" width="130" height="6" rx="3" fill="#c5bfb2" opacity="0.7"/>
+      <rect x="280" y="106" width="102" height="6" rx="3" fill="#c5bfb2" opacity="0.7"/>
+      <rect x="280" y="122" width="122" height="6" rx="3" fill="#c5bfb2" opacity="0.7"/>
+      <rect x="280" y="142" width="92" height="28" rx="4" fill="#d5d0c4"/>
+    </g>
+
+    <!-- Razor-sharp active foreground window -->
+    <g filter="url(#du-focus-shadow)">
+      <rect x="92" y="48" width="256" height="144" rx="8" fill="#ffffff" stroke="#171614" stroke-width="1.2" stroke-opacity="0.22"/>
+    </g>
+
+    <circle cx="106" cy="62" r="2.8" fill="#ddd8cd"/>
+    <circle cx="116" cy="62" r="2.8" fill="#ddd8cd"/>
+    <circle cx="126" cy="62" r="2.8" fill="#ddd8cd"/>
+    <text x="142" y="65.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#171614">Focused Window</text>
+
+    <rect x="274" y="53.5" width="62" height="17" rx="8.5" fill="#f6e3dc"/>
+    <circle cx="284" cy="62" r="2.6" fill="#c44b24"/>
+    <text x="291" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#a63b18">Sharp</text>
+
+    <line x1="92" y1="76" x2="348" y2="76" stroke="#ddd8cd" stroke-width="0.9"/>
+
+    <rect x="108" y="90" width="52" height="86" rx="4" fill="#f1eee7"/>
+    <rect x="115" y="100" width="32" height="4.5" rx="2" fill="#171614" opacity="0.75"/>
+    <rect x="115" y="112" width="38" height="4" rx="2" fill="#78736a" opacity="0.45"/>
+    <rect x="115" y="123" width="28" height="4" rx="2" fill="#78736a" opacity="0.45"/>
+    <rect x="115" y="134" width="35" height="4" rx="2" fill="#78736a" opacity="0.45"/>
+
+    <rect x="174" y="92" width="124" height="7" rx="3" fill="#171614"/>
+    <rect x="174" y="107" width="154" height="4.5" rx="2" fill="#56534c" opacity="0.65"/>
+    <rect x="174" y="118" width="142" height="4.5" rx="2" fill="#56534c" opacity="0.5"/>
+    <rect x="174" y="129" width="118" height="4.5" rx="2" fill="#56534c" opacity="0.5"/>
+
+    <line x1="174" y1="154" x2="328" y2="154" stroke="#ddd8cd" stroke-width="0.8"/>
+    <text x="174" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#78736a">Blur 50%</text>
+    <rect x="236" y="165" width="92" height="4" rx="2" fill="#ddd8cd"/>
+    <rect x="236" y="165" width="46" height="4" rx="2" fill="#c44b24"/>
+    <circle cx="282" cy="167" r="4.2" fill="#ffffff" stroke="#c44b24" stroke-width="1.6"/>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="215" rx="12" fill="none" stroke="#e2ded4" stroke-width="1"/>
+</svg>

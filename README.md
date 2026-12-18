@@ -1,43 +1,96 @@
 <p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/colombo-still.webp">
-  <img src="./assets/colombo.svg" alt="Nipun Yatawara · Colombo, Sri Lanka · I build local-first apps." width="100%">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-light.svg" alt="Nipun Yatawara · Colombo, Sri Lanka · Local-first desktop apps and small system utilities." width="100%">
+  </picture>
 </p>
 
-Hi, I’m **Nipun**. I’m based in Colombo and study software engineering at **The Open University of Sri Lanka**. I build local-first apps and small desktop utilities, and I like making free alternatives to paid tools.
+I study software engineering at **The Open University of Sri Lanka** in Colombo. I build local-first desktop apps and free native alternatives to paid macOS and Windows tools in Rust, Swift, TypeScript, and C#.
 
-<a href="https://www.shocka.site"><img src="./assets/website.svg" alt="Personal website" width="85"></a>&nbsp; <a href="mailto:nipunyatawara.dev@gmail.com"><img src="./assets/email.svg" alt="Email Nipun" width="72"></a>&nbsp; <a href="https://ko-fi.com/nipunyatawara"><img src="./assets/coffee.svg" alt="Buy me a coffee" width="125"></a>
+[shocka.site](https://www.shocka.site) &nbsp;·&nbsp; [Email](mailto:nipunyatawara.dev@gmail.com) &nbsp;·&nbsp; [Buy me a coffee](https://ko-fi.com/nipunyatawara)
 
-## macOS & Windows apps
+## Selected work
 
-<a href="https://github.com/Akatsuki-61/BillFlow"><img src="./assets/billflow.svg" align="absmiddle" width="34" alt=""><strong>BillFlow</strong></a> &nbsp;·&nbsp; [Product page ↗](https://billflow-website.vercel.app/)<br>
-Manage invoices, client work, subcontractor payouts, and profit in one local-first workspace.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Akatsuki-61/BillFlow">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-billflow-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/spec-billflow-light.svg">
+          <img src="./assets/spec-billflow-light.svg" alt="BillFlow local-first invoice and client workspace preview" width="100%">
+        </picture>
+      </a>
+      <br><br>
+      <a href="https://github.com/Akatsuki-61/BillFlow"><strong>BillFlow</strong></a><br>
+      <sub>macOS, Windows · Electron, SQLite</sub><br><br>
+      Track client billing, deliverables, subcontractor payouts, and profit in one local SQLite workspace with no cloud account.<br><br>
+      <a href="https://github.com/Akatsuki-61/BillFlow">Source</a> &nbsp;·&nbsp; <a href="https://billflow-website.vercel.app/">Product page</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nipunyatawara-dev/OmniSync">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-omnisync-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/spec-omnisync-light.svg">
+          <img src="./assets/spec-omnisync-light.svg" alt="OmniSync workspace launcher and GitHub sync dashboard preview" width="100%">
+        </picture>
+      </a>
+      <br><br>
+      <a href="https://github.com/nipunyatawara-dev/OmniSync"><strong>OmniSync</strong></a><br>
+      <sub>macOS, Windows · Electron, TypeScript</sub><br><br>
+      Launch local workspaces and see which repositories are ahead or behind GitHub from one desktop dashboard.<br><br>
+      <a href="https://github.com/nipunyatawara-dev/OmniSync">Source</a> &nbsp;·&nbsp; <a href="https://omnisync-desktop.vercel.app/">Product page</a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/nipunyatawara-dev/Duocle"><img src="./assets/duocle.svg" align="absmiddle" width="34" alt=""><strong>Duocle</strong></a><br>
-Keep your active window sharp while the rest of the desktop blurs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nipunyatawara-dev/Duocle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-duocle-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/spec-duocle-light.svg">
+          <img src="./assets/spec-duocle-light.svg" alt="Duocle active window focus effect preview" width="100%">
+        </picture>
+      </a>
+      <br><br>
+      <a href="https://github.com/nipunyatawara-dev/Duocle"><strong>Duocle</strong></a><br>
+      <sub>macOS, Windows · Rust</sub><br><br>
+      Keep your active window sharp while the rest of the desktop softens. Runs in the macOS menu bar or Windows system tray.<br><br>
+      <a href="https://github.com/nipunyatawara-dev/Duocle">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nipunyatawara-dev/Atomic-Atelier">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-atomic-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/spec-atomic-light.svg">
+          <img src="./assets/spec-atomic-light.svg" alt="Atomic Atelier 3D Carbon orbital model and periodic specimen preview" width="100%">
+        </picture>
+      </a>
+      <br><br>
+      <a href="https://github.com/nipunyatawara-dev/Atomic-Atelier"><strong>Atomic Atelier</strong></a><br>
+      <sub>Web · TypeScript, Three.js</sub><br><br>
+      Explore all 118 elements in 3D, compare periodic trends, and balance 12 equations in a guided reaction lab.<br><br>
+      <a href="https://github.com/nipunyatawara-dev/Atomic-Atelier">Source</a> &nbsp;·&nbsp; <a href="https://atomic-atelier.vercel.app/">Open app</a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/nipunyatawara-dev/yt-down"><img src="./assets/yt-down.svg" align="absmiddle" width="34" alt=""><strong>YT Down</strong></a><br>
-A Rust app for saving YouTube videos, audio, and subtitles. The queue picks up where you left off.
+## System utilities and other tools
 
-<a href="https://github.com/nipunyatawara-dev/OmniSync"><img src="./assets/omnisync.svg" align="absmiddle" width="34" alt=""><strong>OmniSync</strong></a> &nbsp;·&nbsp; [Product page ↗](https://omnisync-desktop.vercel.app/)<br>
-Launch local workspaces and see which repositories need to sync with GitHub.
+| Project | What it does |
+| --- | --- |
+| [**NothingX Desktop**](https://github.com/nipunyatawara-dev/NothingX-Desktop)<br><sub>macOS, Windows · Rust</sub> | Menu-bar and system tray companion for Nothing and CMF earbuds, with battery and noise control settings. |
+| [**YT Down**](https://github.com/nipunyatawara-dev/yt-down)<br><sub>macOS, Windows · Rust</sub> | Desktop downloader for YouTube video, audio, and subtitles with a queue that resumes where it left off. |
+| [**NetCollect**](https://github.com/nipunyatawara-dev/NetCollect)<br><sub>macOS · Swift</sub> | Tracks which applications use your network and logs per-app data usage over time. |
+| [**HiDPI Toggle**](https://github.com/nipunyatawara-dev/HiDPI-Toggle)<br><sub>macOS · Swift</sub> | Turns on Retina HiDPI scaling for external displays from the menu bar. |
+| [**PowerPlan Switcher**](https://github.com/nipunyatawara-dev/windows-powerplan-switcher)<br><sub>Windows · C#</sub> | Switches active Windows power plans from the system tray. |
+| [**Random Stuff**](https://github.com/nipunyatawara-dev/random-stuff-site)<br><sub>Web · TypeScript</sub> | Handpicked directory of useful websites, desktop apps, and scripts at [randomstuff.shocka.site](https://randomstuff.shocka.site/). |
 
-## System utilities
+macOS builds for `omnisync`, `nothingx-desktop`, `netcollect`, and `hidpi-toggle` are also published in [homebrew-tap](https://github.com/nipunyatawara-dev/homebrew-tap):
 
-<a href="https://github.com/nipunyatawara-dev/NetCollect"><img src="./assets/netcollect.svg" align="absmiddle" width="34" alt=""><strong>NetCollect</strong></a> &nbsp; `macOS`<br>
-See which apps use your network and track their data usage over time.
-
-<a href="https://github.com/nipunyatawara-dev/HiDPI-Toggle"><img src="./assets/hidpi.svg" align="absmiddle" width="34" alt=""><strong>HiDPI Toggle</strong></a> &nbsp; `macOS`<br>
-Turn on Retina scaling for external displays from the menu bar.
-
-<a href="https://github.com/nipunyatawara-dev/windows-powerplan-switcher"><img src="./assets/powerplan.svg" align="absmiddle" width="34" alt=""><strong>PowerPlan Switcher</strong></a> &nbsp; `Windows`<br>
-Switch power plans from the system tray.
-
-## Web projects
-
-<a href="https://github.com/nipunyatawara-dev/Atomic-Atelier"><img src="./assets/atomic.svg" align="absmiddle" width="34" alt=""><strong>Atomic Atelier</strong></a> &nbsp;·&nbsp; [Visit site ↗](https://atomic-atelier.vercel.app/)<br>
-Explore all 118 elements in 3D, compare periodic trends, and try quizzes and a guided reaction lab.
-
-<a href="https://github.com/nipunyatawara-dev/random-stuff-site"><img src="./assets/random.svg" align="absmiddle" width="34" alt=""><strong>Random Stuff</strong></a> &nbsp;·&nbsp; [Visit site ↗](https://randomstuff.shocka.site/)<br>
-Browse a curated directory of useful and unusual websites, apps, and scripts.
+```sh
+brew tap nipunyatawara-dev/tap
+```

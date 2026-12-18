@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="os-title os-desc">
+  <title id="os-title">OmniSync repository sync dashboard preview</title>
+  <desc id="os-desc">Sample OmniSync desktop workspace launcher showing local Git repositories, branch status, and one repository highlighted as two commits ahead of GitHub.</desc>
+  <defs>
+    <clipPath id="os-plate"><rect x="0.5" y="0.5" width="439" height="215" rx="12"/></clipPath>
+    <clipPath id="os-win"><rect x="22" y="20" width="396" height="210" rx="8"/></clipPath>
+    <filter id="os-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#os-plate)">
+    <rect width="440" height="216" fill="#14171c"/>
+
+    <g filter="url(#os-shadow)">
+      <rect x="22" y="20" width="396" height="210" rx="8" fill="#1b2028"/>
+    </g>
+
+    <g clip-path="url(#os-win)">
+      <rect x="22" y="20" width="396" height="36" fill="#222832"/>
+      <line x1="22" y1="56" x2="418" y2="56" stroke="#29303b" stroke-width="1"/>
+      <circle cx="36" cy="38" r="3" fill="#29303b"/>
+      <circle cx="47" cy="38" r="3" fill="#29303b"/>
+      <circle cx="58" cy="38" r="3" fill="#29303b"/>
+
+      <text x="76" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#f2f0ea">Workspaces</text>
+      <text x="150" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8594">Sample · 4 local</text>
+
+      <rect x="334" y="28" width="70" height="20" rx="5" fill="#e06840"/>
+      <text x="369" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#ffffff">Push ready</text>
+
+      <!-- Row 1: Highlighted repo needing sync (subtle refined border opacity) -->
+      <rect x="34" y="68" width="372" height="38" rx="6" fill="#222832" stroke="#e06840" stroke-width="1" stroke-opacity="0.52"/>
+      <g transform="translate(46, 80)" fill="none" stroke="#e06840" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="3" cy="3" r="2.2"/><circle cx="11" cy="11" r="2.2"/><path d="M3 5.2 V13 M3 7 Q3 11 8.8 11"/>
+      </g>
+      <text x="68" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#f2f0ea">BillFlow</text>
+      <text x="68" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#7d8594">main · ~/dev/billflow</text>
+
+      <rect x="276" y="78" width="60" height="18" rx="4" fill="#35221c"/>
+      <text x="306" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#f08762">2 ahead</text>
+      <rect x="344" y="78" width="52" height="18" rx="4" fill="#f2f0ea"/>
+      <text x="370" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#1b2028">Launch</text>
+
+      <!-- Row 2 -->
+      <g transform="translate(46, 121)" fill="none" stroke="#7d8594" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="3" cy="3" r="2"/><circle cx="10.5" cy="10.5" r="2"/><path d="M3 5 V12.5 M3 7 Q3 10.5 8.5 10.5"/>
+      </g>
+      <text x="68" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#f2f0ea">Duocle</text>
+      <text x="68" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#7d8594">main · ~/dev/duocle</text>
+      <text x="394" y="131" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8594">Synced</text>
+      <line x1="46" y1="149" x2="396" y2="149" stroke="#29303b" stroke-width="0.7" opacity="0.7"/>
+
+      <!-- Row 3 -->
+      <g transform="translate(46, 160)" fill="none" stroke="#7d8594" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="3" cy="3" r="2"/><circle cx="10.5" cy="10.5" r="2"/><path d="M3 5 V12.5 M3 7 Q3 10.5 8.5 10.5"/>
+      </g>
+      <text x="68" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#f2f0ea">NetCollect</text>
+      <text x="68" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#7d8594">main · ~/dev/netcollect</text>
+      <text x="394" y="170" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8594">Synced</text>
+      <line x1="46" y1="188" x2="396" y2="188" stroke="#29303b" stroke-width="0.7" opacity="0.7"/>
+
+      <!-- Row 4 -->
+      <g transform="translate(46, 198)" fill="none" stroke="#7d8594" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="3" cy="3" r="2"/><circle cx="10.5" cy="10.5" r="2"/><path d="M3 5 V12.5 M3 7 Q3 10.5 8.5 10.5"/>
+      </g>
+      <text x="68" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#f2f0ea">NothingX-Desktop</text>
+      <text x="394" y="204" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8594">1 behind</text>
+    </g>
+
+    <rect x="22" y="20" width="396" height="210" rx="8" fill="none" stroke="#2d3440" stroke-width="1"/>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="215" rx="12" fill="none" stroke="#262c36" stroke-width="1"/>
+</svg>

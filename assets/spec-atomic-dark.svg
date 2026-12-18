@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 216" width="440" height="216" role="img" aria-labelledby="at-title at-desc">
+  <title id="at-title">Atomic Atelier chemistry specimen preview</title>
+  <desc id="at-desc">Architectural orbital diagram of Carbon-12 paired with an element card showing atomic number 6, mass 12.011 u, and Period 2 Pauling electronegativity bars.</desc>
+  <defs>
+    <clipPath id="at-plate"><rect x="0.5" y="0.5" width="439" height="215" rx="12"/></clipPath>
+    <pattern id="at-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0 H0 V22" fill="none" stroke="#29303b" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#at-plate)">
+    <rect width="440" height="216" fill="#14171c"/>
+    <rect width="440" height="216" fill="url(#at-grid)"/>
+
+    <!-- Left stage: Architectural 3D Orbital Model of Carbon (Z=6) -->
+    <g transform="translate(126, 108)">
+      <circle r="76" fill="none" stroke="#29303b" stroke-width="0.7" stroke-dasharray="2 4"/>
+      <ellipse rx="70" ry="26" fill="none" stroke="#f2f0ea" stroke-width="1.15" stroke-opacity="0.55" transform="rotate(-32)"/>
+      <ellipse rx="70" ry="26" fill="none" stroke="#f2f0ea" stroke-width="1.15" stroke-opacity="0.55" transform="rotate(32)"/>
+      <ellipse rx="36" ry="15" fill="none" stroke="#a4aab5" stroke-width="0.9" stroke-opacity="0.75" transform="rotate(86)"/>
+
+      <circle cx="-5" cy="-4" r="7" fill="#f2f0ea"/>
+      <circle cx="5" cy="-5" r="7" fill="#e06840"/>
+      <circle cx="-6" cy="5" r="7" fill="#e06840"/>
+      <circle cx="6" cy="4" r="7" fill="#f2f0ea"/>
+      <circle cx="0" cy="0" r="7.5" fill="#e06840" stroke="#14171c" stroke-width="1.2"/>
+
+      <circle cx="-59" cy="37" r="4.2" fill="#f2f0ea" stroke="#14171c" stroke-width="1.4"/>
+      <circle cx="59" cy="-37" r="4.2" fill="#f2f0ea" stroke="#14171c" stroke-width="1.4"/>
+      <circle cx="-58" cy="-36" r="4.2" fill="#f2f0ea" stroke="#14171c" stroke-width="1.4"/>
+      <circle cx="58" cy="36" r="4.2" fill="#e06840" stroke="#14171c" stroke-width="1.4"/>
+      <circle cx="3" cy="-36" r="3.4" fill="#a4aab5" stroke="#14171c" stroke-width="1.2"/>
+      <circle cx="-3" cy="36" r="3.4" fill="#a4aab5" stroke="#14171c" stroke-width="1.2"/>
+    </g>
+
+    <!-- Right stage: Periodic Element Specimen Card -->
+    <g transform="translate(244, 26)">
+      <rect width="170" height="164" rx="8" fill="#1b2028" stroke="#2d3440" stroke-width="1"/>
+      <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#e06840">06</text>
+      <text x="154" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8594">1s² 2s² 2p²</text>
+
+      <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-2" fill="#f2f0ea">C</text>
+
+      <text x="72" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f2f0ea">Carbon</text>
+      <text x="72" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a4aab5">12.011 u</text>
+
+      <line x1="16" y1="98" x2="154" y2="98" stroke="#29303b" stroke-width="0.9"/>
+
+      <text x="16" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" fill="#7d8594">Electronegativity</text>
+      <text x="154" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#e06840">2.55</text>
+
+      <g transform="translate(17, 124)">
+        <rect x="0" y="21" width="14" height="7" rx="2" fill="#29303b"/>
+        <rect x="20" y="17" width="14" height="11" rx="2" fill="#29303b"/>
+        <rect x="40" y="14" width="14" height="14" rx="2" fill="#29303b"/>
+        <rect x="60" y="10" width="14" height="18" rx="2" fill="#e06840"/>
+        <rect x="80" y="7" width="14" height="21" rx="2" fill="#29303b"/>
+        <rect x="100" y="4" width="14" height="24" rx="2" fill="#29303b"/>
+        <rect x="120" y="0" width="14" height="28" rx="2" fill="#29303b"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="215" rx="12" fill="none" stroke="#262c36" stroke-width="1"/>
+</svg>
